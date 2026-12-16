@@ -3,6 +3,7 @@ import { defineProps } from 'vue';
 import jobData from '../jobs.json'
 import Job from './Job.vue';
 import { ref } from 'vue';
+import { RouterLink } from 'vue-router';
 
 defineProps({
     limit: Number,
@@ -28,7 +29,7 @@ const jobs = ref(jobData); // Making it reactive, similar to useState
     </section>
 
     <section v-if="showAllButton" class="m-auto max-w-lg my-10 px-6">
-        <a href="/jobs" class="block bg-black text-white text-center py-4 px-6 rounded-xl hover:bg-gray-700">View
-            All Jobs</a>
+        <RouterLink to="/jobs" class="block bg-black text-white text-center py-4 px-6 rounded-xl hover:bg-gray-700">View
+            All Jobs</RouterLink>
     </section>
 </template>
