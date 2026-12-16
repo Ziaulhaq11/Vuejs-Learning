@@ -13,8 +13,6 @@ defineProps({
 })
 
 const jobs = ref(jobData); // Making it reactive, similar to useState
-
-console.log(jobs.value)
 </script>
 
 <template>

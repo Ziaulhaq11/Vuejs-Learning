@@ -9,5 +9,5 @@ import Navbar from './components/Navbar.vue'
   <Navbar />
   <Hero title="Become a React Dev" />
   <HomeCards />
-  <JobListings :limit="2" :show-all-button="true" />
+  <JobListings :limit="3" :show-all-button="true" />
 </template>
